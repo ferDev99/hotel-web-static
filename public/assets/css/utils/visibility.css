@@ -1,0 +1,10 @@
+.sc-hidden {
+    display: none !important;
+}
+
+@media screen and (max-width:575px)
+{
+    .sc-hidden\@m{
+        display:none!important
+    }
+}

@@ -1,0 +1,13 @@
+.sc-section {
+    padding: 80px 80px;
+}
+
+/* this is extra small for mobile screen */
+@media screen and (max-width: 575px) {
+    .sc-section {
+        padding-top: 30px;
+        padding-left: 10px;
+        padding-right: 10px;
+        padding-bottom: 30px;
+    }
+}

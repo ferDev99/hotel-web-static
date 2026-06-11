@@ -1,0 +1,20 @@
+.sc-footer {
+    background-color: var(--bg-primary-color);
+    background-image: url("/assets/images/background-pattern.jpg");
+    background-position: center center;
+    background-repeat: repeat;
+    background-size: 270px auto;
+
+    padding-top: 80px;
+    padding-bottom: 30px;
+  }
+  
+
+@media screen and (max-width: 575px) {
+  .sc-footer {
+      padding-top: 30px;
+      padding-left: 10px;
+      padding-right: 10px;
+      padding-bottom: 30px;
+  }
+}

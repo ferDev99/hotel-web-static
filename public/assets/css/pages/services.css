@@ -1,0 +1,12 @@
+.services {
+  background: linear-gradient(#000000a1, #00000000),
+    url("/assets/images/services.jpg") center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}

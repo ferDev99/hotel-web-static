@@ -1,0 +1,16 @@
+/* This is text color */
+.sc-text-primary-color {
+  color: var(--bs-primary-color);
+}
+.sc-text-secondary-color {
+  color: var(--bs-secondary-color);
+}
+.sc-text-black-color {
+  color: var(--bs-black-color);
+}
+.sc-text-light-color {
+  color: var(--bs-light-color);
+}
+.sc-text-light-green-color {
+  color: var(--bs-light-color);
+}

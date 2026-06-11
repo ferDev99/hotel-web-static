@@ -1,0 +1,196 @@
+.header-section {
+  background: linear-gradient(#000000a1, #00000083),
+    url("/assets/images/event/header-1.jpg") center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  .title {
+    font-family: "Jost", sans-serif;
+    font-weight: bold;
+    font-size: 64px;
+    margin-bottom: 18px;
+  }
+
+  .sub-title {
+    font-weight: bold;
+    font-size: 18px;
+    letter-spacing: 2px;
+  }
+}
+
+.about-section::before {
+  content: ' ';
+  display: block;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.1;
+  background-image: url("/assets/images/event/header-1.jpg");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+}
+  
+.about-section {
+  position: relative;
+
+  .sub-label {
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+
+  .title {
+    /* font-family: "Jost", sans-serif; */
+    font-weight: bold;
+    font-size: 3rem;
+    margin-bottom: 18px;
+  }
+
+  .sub-title {
+    font-weight: bold;
+    font-size: 1rem;
+    letter-spacing: 2px;
+  }
+  
+  .box-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    .box-icon {
+      display: inline-flex;
+      padding: 20px;
+    }
+
+    .box-content {
+      /* flex-grow: 1; */
+      text-align: center;
+      padding: 2px 2px;
+    }
+  }
+}
+
+.wedding-section {
+
+  .wrapper {
+    display: flex;
+    flex-flow: row wrap;
+  
+    .image-layout {
+      background-image: url("/assets/images/event/wedding-1.jpg");
+      background-repeat: no-repeat;
+      background-position: center center;
+      background-size: cover;
+  
+      width: 60%;
+      height: 400px;
+    }
+  
+    .content-layout {
+      background-color: var(--bg-primary-color);
+      background-image: url("/assets/images/background-pattern.jpg");
+      background-position: center center;
+      background-repeat: repeat;
+      background-size: 270px auto;
+  
+      width: 40%;
+      height: 400px;
+  
+      padding-top: 80px;
+      padding-bottom: 80px;
+      padding-left: 100px;
+      padding-right: 100px;
+    }
+  }
+
+}
+
+.function-section {
+  margin-top: 80px;
+  margin-bottom: 80px;
+
+  .wrapper {
+    display: flex;
+    flex-flow: row wrap;
+  
+    .image-layout {
+      background-image: url("/assets/images/event/function-1.jpg");
+      background-repeat: no-repeat;
+      background-position: center center;
+      background-size: cover;
+  
+      width: 60%;
+      height: 400px;
+    }
+  
+    .content-layout {
+      background-color: var(--bg-primary-color);
+      background-image: url("/assets/images/background-pattern.jpg");
+      background-position: center center;
+      background-repeat: repeat;
+      background-size: 270px auto;
+  
+      width: 40%;
+      height: 400px;
+  
+      padding-top: 80px;
+      padding-bottom: 80px;
+      padding-left: 100px;
+      padding-right: 100px;
+    }
+  }
+
+}
+
+
+
+/* this is extra small for mobile screen */
+@media screen and (max-width: 575px) {
+  .wedding-section .wrapper {
+    display: flex;
+    flex-direction: column; /* Initially, mobile first */
+
+    .image-layout {
+      width: 100%;
+      /* display: none; */
+    }
+
+    .content-layout {
+      width: 100%;
+
+      padding-top: 30px;
+      padding-bottom: 50px;
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+  }
+
+  .function-section .wrapper {
+    display: flex;
+    flex-direction: column; /* Initially, mobile first */
+
+    .image-layout {
+      width: 100%;
+      /* display: none; */
+    }
+
+    .content-layout {
+      width: 100%;
+
+      padding-top: 30px;
+      padding-bottom: 50px;
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+  }
+  
+}

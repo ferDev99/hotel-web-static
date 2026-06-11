@@ -1,0 +1,12 @@
+:root {
+    --bs-primary-color: #475746;
+    --bs-secondary-color: #ced4da;
+    --bs-black-color: #000000;
+    --bs-light-color: #ffffff;
+    --bs-light-green-color: #9ead9d;
+
+    --sc-border-radius: 0.25rem;
+    --sc-border-width: 1px;
+    --sc-border-color: #E5E5E5;
+  }
+  

@@ -1,0 +1,123 @@
+.header-section {
+  background: linear-gradient(#000000a1, #00000083),
+    url("/assets/images/rooms/header-1.jpg") center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  .title {
+    font-family: "Jost", sans-serif;
+    font-weight: bold;
+    font-size: 3rem;
+    margin-bottom: 18px;
+  }
+
+  .sub-title {
+    font-weight: bold;
+    font-size: 1rem;
+    letter-spacing: 2px;
+  }
+}
+
+.about-section {
+  position: relative;
+
+  .content {
+    position: relative;
+  }
+
+  .sub-label {
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+
+  .title {
+    /* font-family: "Jost", sans-serif; */
+    font-weight: bold;
+    font-size: 40px;
+    margin-bottom: 18px;
+  }
+
+  .sub-title {
+    font-weight: bold;
+    font-size: 18px;
+    letter-spacing: 2px;
+  }
+  
+  .box-wrapper {
+    display: flex;
+
+    .box-icon {
+      padding-right: 20px;
+    }
+
+    .box-content {
+      padding-right: 20px;
+    }
+  }
+
+  .box-divider {
+    text-align: center;
+
+    margin-top: 20px;
+  }
+}
+
+.rooms-section {
+  .box-wrapper {
+    border: var(--sc-border-width) solid var(--bs-border-color);
+
+    .box-content {
+      padding: 30px 30px;
+
+      .room-icons {
+        display: flex;
+        flex-wrap: wrap;
+
+        .icon-item {
+          display: flex;
+          align-items: center;
+          padding-right: 30px;
+
+          .icon {
+            padding-right: 10px;
+            color: var(--bs-primary-color);
+          }
+
+          .text {
+            font-weight: bold;
+            color: var(--bs-primary-color);
+          }
+        }
+      }
+
+      .room-description {
+        margin-top: 30px;
+      }
+
+      .room-rate {
+        margin-top: 20px;
+
+        .rate-amount {
+          font-family: "Jost", sans-serif;
+          font-weight: bold;
+          color: var(--bs-primary-color);
+        }
+      }
+    }
+  }
+}
+
+/* this is extra small for mobile screen */
+@media screen and (max-width: 575px) {
+  .float-end {
+    float: left !important;
+  }
+
+}

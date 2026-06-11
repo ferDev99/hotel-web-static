@@ -1,0 +1,78 @@
+.header-section {
+  background: linear-gradient(#000000a1, #00000083),
+    url("/assets/images/restaurant/header-1.jpg") center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  .title {
+    font-family: "Jost", sans-serif;
+    font-weight: bold;
+    font-size: 3rem;
+    margin-bottom: 18px;
+  }
+
+  .sub-title {
+    font-weight: bold;
+    font-size: 1rem;
+    letter-spacing: 2px;
+  }
+}
+
+.about-section {
+  .sub-label {
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+
+  .title {
+    /* font-family: "Jost", sans-serif; */
+    font-weight: bold;
+    font-size: 40px;
+    margin-bottom: 18px;
+  }
+
+  .sub-title {
+    font-weight: bold;
+    font-size: 18px;
+    letter-spacing: 2px;
+  }
+
+  .wrapper {
+    display: flex;
+    align-items: end;
+
+    .content-layout {
+      padding: 50px 50px;
+
+      color: white;
+    }
+  }
+
+  .restaurant-content {
+
+    background: linear-gradient(#000000a1, #00000083),
+      url("/assets/images/restaurant/restaurant-1.jpg") center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 500px;
+
+    
+  }
+  .bar-content {
+
+    background: linear-gradient(#000000a1, #00000083),
+      url("/assets/images/restaurant/bar-1.jpg") center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 500px;
+  }
+}

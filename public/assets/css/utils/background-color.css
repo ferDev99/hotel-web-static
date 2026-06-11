@@ -1,0 +1,22 @@
+.sc-body-bg-primary {
+  background: var(--bs-primary-color);
+}
+.sc-body-bg-primary .navbar-brand {
+  color: #fff;
+}
+.sc-body-bg-primary .toggler-icon {
+  background-color: #fff;
+}
+.sc-body-bg-primary .navbar-toggler.collapsed .toggler-icon {
+  background-color: #fff;
+}
+.sc-body-bg-primary ul li a {
+  color: #fff;
+}
+
+.sc-body-bg-secondary {
+  background: var(--bs-secondary-color);
+}
+.sc-body-bg-light-green {
+  background: var(--bs-light-green-color);
+}

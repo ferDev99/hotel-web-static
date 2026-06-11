@@ -1,0 +1,78 @@
+.sc-table{
+    border-collapse: collapse;
+    border-spacing: 0;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+* + .sc-table{
+    margin-top: 20px;
+}
+
+/* Header
+   ================================================== */
+.sc-table th  {
+    padding: 16px 12px;
+    text-align: left;
+    vertical-align: bottom;
+    font-size: 16px;
+    font-weight: bold;
+    color: #454545;
+}
+
+
+
+/* Cell
+   ================================================== */
+
+.sc-table td{
+    padding: 16px 12px;
+    vertical-align: top;
+    color: #454545;
+    font-weight: lighter;
+}
+
+.sc-table td > :last-child{
+    margin-bottom: 0;
+}
+
+
+
+/* Alignment modifier
+   ================================================== */
+
+.sc-table-middle,
+.sc-table-middle td{
+    vertical-align: middle !important;
+}
+
+/* Style modifier
+   ================================================== */
+
+/*
+ * Divider
+ */
+
+ .sc-table-divider > tr:not(:first-child),
+ .sc-table-divider > :not(:first-child) > tr,
+ .sc-table-divider > :first-child > tr:not(:first-child){
+     border-top: 0.235px solid #E5E5E5;
+ }
+
+ /*
+ * Striped
+ */
+
+.sc-table-striped > tr:nth-of-type(odd),
+.sc-table-striped tbody tr:nth-of-type(odd){
+    background: #F8F8F8;
+}
+
+/*
+ * Hover
+ */
+
+ .sc-table-hover > tr:hover,
+ .sc-table-hover tbody tr:hover{
+    background: #FFD;
+ }

@@ -1,0 +1,7 @@
+{
+    "/js/layout/navbar.js": "/js/layout/navbar.js",
+    "/js/pages/home/view.js": "/js/pages/home/view.js",
+    "/js/pages/rooms/list.js": "/js/pages/rooms/list.js",
+    "/js/pages/rooms/view.js": "/js/pages/rooms/view.js",
+    "/js/pages/checkout/view.js": "/js/pages/checkout/view.js"
+}

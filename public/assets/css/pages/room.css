@@ -1,0 +1,147 @@
+.header-section {
+  display: inline-block;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  height: 50vh;
+  background: linear-gradient(#000000a1, #00000083);
+
+  img {
+    object-fit: cover; 
+    pointer-events: none;
+    position: absolute;
+    width: 100%;
+    height: 50vh;
+    z-index: -1;
+  }
+
+  .details {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50vh;
+
+    .title {
+        font-family: "Jost", sans-serif;
+        font-weight: bold;
+        font-size: 3rem;
+        margin-bottom: 18px;
+      }
+    
+      .sub-title {
+        font-weight: bold;
+        font-size: 1rem;
+        letter-spacing: 2px;
+      }
+    }
+}
+  
+.room-details {
+  .room-icons {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 10px;
+
+    .icon-item {
+      display: flex;
+      align-items: center;
+      padding-right: 30px;
+
+      .icon {
+        padding-right: 10px;
+        color: var(--bs-primary-color);
+      }
+
+      .text {
+        font-weight: bold;
+        color: var(--bs-primary-color);
+      }
+    }
+  }
+
+  .room-description {
+    margin-top: 30px;
+  }
+
+  .room-amenities {
+    margin-top: 50px;
+
+    .box-wrapper {
+      display: flex;
+      margin-top: 10px;
+  
+      .box-icon {
+        padding-right: 30px;
+        color: var(--bs-primary-color);
+      }
+  
+      .box-content {
+        /* color: var(--bs-primary-color); */
+      }
+    }
+  }
+
+  .rate-amount {
+    font-family: "Jost", sans-serif;
+    font-weight: bold;
+    color: var(--bs-primary-color);
+
+    margin-bottom: 0px;
+  }
+
+  .room-gallery {
+    margin-top: 50px;
+  }
+
+  /* .room-rate {
+    background: var(--bs-primary-color) !important;
+    height: auto;
+    color: white;
+  } */
+}
+
+.book-section {
+  box-shadow: 0 5px 30px rgba(80, 57, 24, 0.15);
+  padding: 20px 20px;
+
+  position: -webkit-sticky;
+  position: sticky;
+  top: 75px;
+}
+
+/* this is extra small for mobile screen */
+@media screen and (max-width: 575px) {
+  .float-end {
+    float: left !important;
+  }
+
+  .room-details .room-icons {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 10px;
+
+    .icon-item {
+      display: flex;
+      align-items: center;
+      padding-right: 20px;
+
+      .icon {
+        padding-right: 10px;
+        color: var(--bs-primary-color);
+        font-size: 12px;
+      }
+
+      .text {
+        font-weight: bold;
+        color: var(--bs-primary-color);
+        font-size: 12px;
+      }
+    }
+  }
+
+  .book-section {
+    box-shadow: 0 5px 30px rgba(80, 57, 24, 0.15);
+    padding: 20px 20px;
+  }
+
+}

@@ -1,0 +1,102 @@
+.header-section {
+    background: linear-gradient(#000000a1, #00000083),
+      url("/assets/images/checkout/header-1.jpg") center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 50vh;
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  
+    .title {
+      font-family: "Jost", sans-serif;
+      font-weight: bold;
+      font-size: 3rem;
+      margin-bottom: 18px;
+    }
+  
+    .sub-title {
+      font-weight: bold;
+      font-size: 1rem;
+      letter-spacing: 2px;
+    }
+}
+
+.rooms-section {
+    .box-wrapper {
+        border: var(--sc-border-width) solid var(--bs-border-color);
+
+        .box-content {
+            position: relative;
+
+            padding-top: 15px;
+            padding-left: 30px;
+            padding-right: 30px;
+            padding-bottom: 15px;
+
+            p {
+                margin-bottom: 0px;
+            }
+
+            .room-rate {
+                margin-top: 20px;
+
+                .rate-amount {
+                    font-family: "Jost", sans-serif;
+                    font-weight: bold;
+                    color: var(--bs-primary-color);
+                    font-size: 20px;
+                }
+            }
+            
+            .remove-icon {
+                position: absolute;
+
+                float: right;
+                top: 14px;
+                right: 20px;
+            }
+        }
+    }
+}
+
+.guest-section {
+    box-shadow: 0 5px 30px rgba(80, 57, 24, 0.15);
+    padding: 20px 20px;
+  
+    position: -webkit-sticky;
+    position: sticky;
+    top: 75px;
+}
+
+.modal-header {
+    background-color: var(--bg-primary-color);
+    background-image: url("/assets/images/background-pattern.jpg");
+    background-position: center center;
+    background-repeat: repeat;
+    background-size: 270px auto;
+
+    height: 75px;
+
+    color: white;
+}
+
+/* this is extra small for mobile screen */
+@media screen and (max-width: 576px) {
+    .rooms-section .box-wrapper .box-content {
+        padding: 15px 15px;
+    }
+
+    .float-end {
+        float: left !important;
+      }
+    
+    .guest-section {
+        box-shadow: 0 5px 30px rgba(80, 57, 24, 0.15);
+        padding: 20px 20px;
+      }
+    
+  }

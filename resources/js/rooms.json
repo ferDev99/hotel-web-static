@@ -1,0 +1,287 @@
+[
+    {
+        "slug": {
+            "full": "Jlf3ijixFhXW-superior-king",
+            "display": "superior-king",
+            "code": "Jlf3ijixFhXW"
+        },
+        "is_featured": 0,
+        "name": "Superior King",
+        "description": "Superior King Lorem ipsum dolor sit, amet consectetur adipisicing elit.",
+        "photo": "assets/images/rooms/room-3.jpg",
+        "room_area": "42 sqm",
+        "min_no_of_person": "1",
+        "max_no_of_person": "3",
+        "no_of_bed": "1",
+        "no_of_bath": "1",
+        "details": "<p>Superior Lorem ipsum dolor sit, amet consectetur adipisicing elit. Expedita, iusto veritatis. Natus nam reprehenderit nihil iste quisquam fugit veritatis quasi deleniti corrupti consectetur facere libero error eum explicabo, sit expedita.</p><ul><li>Lorem ipsum dolor sit amet consectetur adipisicing elit</li><li>Lorem ipsum dolor sit amet consectetur adipisicing elit</li></ul>",
+        "amenities": [
+            {
+                "order_no": 1,
+                "name": "Superior Air Conditioner"
+            },
+            {
+                "order_no": 2,
+                "name": "Wi-Fi & Internet"
+            },
+            {
+                "order_no": 3,
+                "name": "Cable & TV"
+            },
+            {
+                "order_no": 4,
+                "name": "In-room Refrigerator"
+            },
+            {
+                "order_no": 5,
+                "name": "Slippers"
+            },
+            {
+                "order_no": 6,
+                "name": "Shampoo"
+            },
+            {
+                "order_no": 7,
+                "name": "Towels"
+            },
+            {
+                "order_no": 8,
+                "name": "Welcome Drinks"
+            }
+        ],
+        "room_rate": 6200,
+        "other_photos": [
+            "assets/images/rooms/room-3.jpg",
+            "assets/images/rooms/room-4.jpg",
+            "assets/images/rooms/room-5.jpg"
+        ]
+    },
+    {
+        "slug": {
+            "full": "E6yjOITdI3nq-grand-deluxe",
+            "display": "grand-deluxe",
+            "code": "E6yjOITdI3nq"
+        },
+        "is_featured": 0,
+        "name": "Grand Deluxe",
+        "description": "Grand Deluxe Lorem ipsum dolor sit, amet consectetur adipisicing elit.",
+        "photo": "assets/images/rooms/room-1.jpg",
+        "room_area": "42 sqm",
+        "min_no_of_person": "1",
+        "max_no_of_person": "2",
+        "no_of_bed": "1",
+        "no_of_bath": "1",
+        "details": "<p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Expedita, iusto veritatis. Natus nam reprehenderit nihil iste quisquam fugit veritatis quasi deleniti corrupti consectetur facere libero error eum explicabo, sit expedita.</p><ul><li>Lorem ipsum dolor sit amet consectetur adipisicing elit</li><li>Lorem ipsum dolor sit amet consectetur adipisicing elit</li></ul>",
+        "amenities": [
+            {
+                "order_no": 1,
+                "name": "Air Conditioner"
+            },
+            {
+                "order_no": 2,
+                "name": "Wi-Fi & Internet"
+            },
+            {
+                "order_no": 3,
+                "name": "Cable & TV"
+            },
+            {
+                "order_no": 4,
+                "name": "In-room Refrigerator"
+            },
+            {
+                "order_no": 5,
+                "name": "Slippers"
+            },
+            {
+                "order_no": 6,
+                "name": "Shampoo"
+            },
+            {
+                "order_no": 7,
+                "name": "Towels"
+            },
+            {
+                "order_no": 8,
+                "name": "Welcome Drinks"
+            }
+        ],
+        "room_rate": 4200,
+        "other_photos": [
+            "assets/images/rooms/room-1.jpg",
+            "assets/images/rooms/room-2.jpg",
+            "assets/images/rooms/room-3.jpg"
+        ]
+    },
+    {
+        "slug": {
+            "full": "cv5YVBlzirXz-deluxe-twin",
+            "display": "deluxe-twin",
+            "code": "cv5YVBlzirXz"
+        },
+        "is_featured": 1,
+        "name": "Deluxe Twin",
+        "description": "Deluxe Twin Lorem ipsum dolor sit, amet consectetur adipisicing elit.",
+        "photo": "assets/images/rooms/room-2.jpg",
+        "room_area": "42 sqm",
+        "min_no_of_person": "1",
+        "max_no_of_person": "2",
+        "no_of_bed": "1",
+        "no_of_bath": "1",
+        "details": "<p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Expedita, iusto veritatis. Natus nam reprehenderit nihil iste quisquam fugit veritatis quasi deleniti corrupti consectetur facere libero error eum explicabo, sit expedita.</p><ul><li>Lorem ipsum dolor sit amet consectetur adipisicing elit</li><li>Lorem ipsum dolor sit amet consectetur adipisicing elit</li></ul>",
+        "amenities": [
+            {
+                "order_no": 1,
+                "name": "Air Conditioner"
+            },
+            {
+                "order_no": 2,
+                "name": "Wi-Fi & Internet"
+            },
+            {
+                "order_no": 3,
+                "name": "Cable & TV"
+            },
+            {
+                "order_no": 4,
+                "name": "In-room Refrigerator"
+            },
+            {
+                "order_no": 5,
+                "name": "Slippers"
+            },
+            {
+                "order_no": 6,
+                "name": "Shampoo"
+            },
+            {
+                "order_no": 7,
+                "name": "Towels"
+            },
+            {
+                "order_no": 8,
+                "name": "Welcome Drinks"
+            }
+        ],
+        "room_rate": 3200,
+        "other_photos": [
+            "assets/images/rooms/room-2.jpg",
+            "assets/images/rooms/room-3.jpg",
+            "assets/images/rooms/room-4.jpg"
+        ]
+    },
+    {
+        "slug": {
+            "full": "jFhS3KDalsDA-deluxe-king",
+            "display": "deluxe-king",
+            "code": "jFhS3KDalsDA"
+        },
+        "is_featured": 1,
+        "name": "Deluxe King",
+        "description": "Deluxe King Lorem ipsum dolor sit, amet consectetur adipisicing elit.",
+        "photo": "assets/images/rooms/room-4.jpg",
+        "room_area": "42 sqm",
+        "min_no_of_person": "1",
+        "max_no_of_person": "2",
+        "no_of_bed": "1",
+        "no_of_bath": "1",
+        "details": "<p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Expedita, iusto veritatis. Natus nam reprehenderit nihil iste quisquam fugit veritatis quasi deleniti corrupti consectetur facere libero error eum explicabo, sit expedita.</p><ul><li>Lorem ipsum dolor sit amet consectetur adipisicing elit</li><li>Lorem ipsum dolor sit amet consectetur adipisicing elit</li></ul>",
+        "amenities": [
+            {
+                "order_no": 1,
+                "name": "Air Conditioner"
+            },
+            {
+                "order_no": 2,
+                "name": "Wi-Fi & Internet"
+            },
+            {
+                "order_no": 3,
+                "name": "Cable & TV"
+            },
+            {
+                "order_no": 4,
+                "name": "In-room Refrigerator"
+            },
+            {
+                "order_no": 5,
+                "name": "Slippers"
+            },
+            {
+                "order_no": 6,
+                "name": "Shampoo"
+            },
+            {
+                "order_no": 7,
+                "name": "Towels"
+            },
+            {
+                "order_no": 8,
+                "name": "Welcome Drinks"
+            }
+        ],
+        "room_rate": 3600,
+        "other_photos": [
+            "assets/images/rooms/room-4.jpg",
+            "assets/images/rooms/room-5.jpg",
+            "assets/images/rooms/room-1.jpg"
+        ]
+    },
+    {
+        "slug": {
+            "full": "ufdDSus3adDs-double-deluxe-queen",
+            "display": "double-deluxe-queen",
+            "code": "ufdDSus3adDs"
+        },
+        "is_featured": 1,
+        "name": "Double Deluxe Queen",
+        "description": "Double Deluxe Queen Lorem ipsum dolor sit, amet consectetur adipisicing elit.",
+        "photo": "assets/images/rooms/room-5.jpg",
+        "room_area": "42 sqm",
+        "min_no_of_person": "1",
+        "max_no_of_person": "2",
+        "no_of_bed": "1",
+        "no_of_bath": "1",
+        "details": "<p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Expedita, iusto veritatis. Natus nam reprehenderit nihil iste quisquam fugit veritatis quasi deleniti corrupti consectetur facere libero error eum explicabo, sit expedita.</p><ul><li>Lorem ipsum dolor sit amet consectetur adipisicing elit</li><li>Lorem ipsum dolor sit amet consectetur adipisicing elit</li></ul>",
+        "amenities": [
+            {
+                "order_no": 1,
+                "name": "Air Conditioner"
+            },
+            {
+                "order_no": 2,
+                "name": "Wi-Fi & Internet"
+            },
+            {
+                "order_no": 3,
+                "name": "Cable & TV"
+            },
+            {
+                "order_no": 4,
+                "name": "In-room Refrigerator"
+            },
+            {
+                "order_no": 5,
+                "name": "Slippers"
+            },
+            {
+                "order_no": 6,
+                "name": "Shampoo"
+            },
+            {
+                "order_no": 7,
+                "name": "Towels"
+            },
+            {
+                "order_no": 8,
+                "name": "Welcome Drinks"
+            }
+        ],
+        "room_rate": 4200,
+        "other_photos": [
+            "assets/images/rooms/room-5.jpg",
+            "assets/images/rooms/room-1.jpg",
+            "assets/images/rooms/room-2.jpg"
+        ]
+    }
+]
